@@ -26,8 +26,8 @@ services:
       postgres:
         condition: service_healthy
     environment:
-      DBT_HOST: postgres
-      DBT_PORT: 5432
+      DBT_HOST: ${DBT_HOST}
+      DBT_PORT: ${DBT_PORT}
       DBT_USER: ${DBT_USER}
       DBT_PASSWORD: ${DBT_PASSWORD}
       DBT_DBNAME: ${DBT_DBNAME}
